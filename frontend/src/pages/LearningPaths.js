@@ -116,13 +116,13 @@ const LearningPaths = () => {
                           <div className="flex-shrink-0 mt-1">
                             <CheckCircle
                               size={20}
-                              className={${
+                              className={`${
                                 step.status === "completed"
                                   ? "text-green-600"
                                   : step.status === "in-progress"
                                   ? "text-blue-600"
                                   : "text-slate-400"
-                              }}
+                              }`}
                             />
                           </div>
                           <div className="flex-grow">
