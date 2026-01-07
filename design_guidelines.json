@@ -1,0 +1,154 @@
+{
+  "brand": {
+    "name": "KLOUDSYNC",
+    "tagline": "Engineering Reliability. Building Careers.",
+    "description": "Premium DevOps & Cloud Training Institute",
+    "tone": "Enterprise, Authoritative, Precision, Career-Shaping",
+    "archetype": "The Architect (Structure, Reliability, Future-Proofing)"
+  },
+  "theme": {
+    "mode": "light",
+    "strategy": "Professional Light Theme with Subtle Dark Accents",
+    "visual_style": "Swiss & High-Contrast (Archetype 4) mixed with Organic & Earthy (Archetype 1) for trust."
+  },
+  "typography": {
+    "headings": {
+      "family": "Plus Jakarta Sans",
+      "weights": ["600", "700", "800"],
+      "usage": "Headings, Hero Text, Section Titles",
+      "letter_spacing": "tracking-tight"
+    },
+    "body": {
+      "family": "Inter",
+      "weights": ["400", "500"],
+      "usage": "Paragraphs, UI Elements, Navigation",
+      "letter_spacing": "tracking-normal"
+    },
+    "mono": {
+      "family": "JetBrains Mono",
+      "usage": "Code snippets, Technical terms, Stats"
+    }
+  },
+  "colors": {
+    "primary": {
+      "name": "Slate Navy",
+      "hex": "#0F172A",
+      "tailwind": "slate-900",
+      "usage": "Primary Text, Strong Borders, Footer Background"
+    },
+    "secondary": {
+      "name": "Enterprise Blue",
+      "hex": "#2563EB",
+      "tailwind": "blue-600",
+      "usage": "Primary Buttons, Active States, Links"
+    },
+    "accent": {
+      "name": "Cyber Teal",
+      "hex": "#0EA5E9",
+      "tailwind": "sky-500",
+      "usage": "Gradients, Highlights, Icons"
+    },
+    "background": {
+      "main": "#F8FAFC",
+      "card": "#FFFFFF",
+      "subtle": "#F1F5F9"
+    },
+    "text": {
+      "primary": "#0F172A",
+      "secondary": "#475569",
+      "muted": "#94A3B8"
+    }
+  },
+  "layout": {
+    "container": "max-w-7xl mx-auto px-4 sm:px-6 lg:px-8",
+    "spacing": {
+      "section": "py-24 lg:py-32",
+      "element": "gap-8"
+    },
+    "grid_strategy": "Bento Grid (Mode A) for Features and Courses",
+    "border_radius": "rounded-xl"
+  },
+  "components": {
+    "buttons": {
+      "primary": "bg-slate-900 text-white hover:bg-slate-800 rounded-full px-8 py-3 font-medium transition-all hover:scale-105",
+      "secondary": "bg-white text-slate-900 border border-slate-200 hover:bg-slate-50 rounded-full px-8 py-3 font-medium"
+    },
+    "cards": {
+      "style": "bg-white border border-slate-100 shadow-sm hover:shadow-md transition-all duration-300 hover:-translate-y-1",
+      "padding": "p-8"
+    },
+    "inputs": {
+      "style": "bg-white border-slate-200 focus:ring-2 focus:ring-blue-500/20 focus:border-blue-500 rounded-lg"
+    }
+  },
+  "visual_enhancers": {
+    "gradients": "Subtle mesh gradients in background (Blue/Slate/White)",
+    "glassmorphism": "Used in sticky header: bg-white/80 backdrop-blur-md border-b border-slate-200/50",
+    "shadows": "Soft, diffuse shadows: shadow-[0_8px_30px_rgb(0,0,0,0.04)]",
+    "textures": "Subtle noise overlay on solid colors to reduce digital flatness"
+  },
+  "motion": {
+    "library": "framer-motion",
+    "scroll": "lenis",
+    "entrance": "Fade up with stagger for lists",
+    "hover": "Scale 1.02, Lift -4px",
+    "micro_interactions": "Icon bounce on hover, Button glow"
+  },
+  "image_urls": {
+    "hero_bg": "https://images.unsplash.com/photo-1750969185331-e03829f72c7d?crop=entropy&cs=srgb&fm=jpg&q=85",
+    "server_room": "https://images.unsplash.com/photo-1645477704075-cb3d14b349ee?crop=entropy&cs=srgb&fm=jpg&q=85",
+    "team_meeting": "https://images.unsplash.com/photo-1758518729685-f88df7890776?crop=entropy&cs=srgb&fm=jpg&q=85",
+    "devops_engineer": "https://images.unsplash.com/photo-1710770563074-6d9cc0d3e338?crop=entropy&cs=srgb&fm=jpg&q=85",
+    "cyber_security": "https://images.unsplash.com/photo-1696013910376-c56f76dd8178?crop=entropy&cs=srgb&fm=jpg&q=85",
+    "student_learning": "https://images.unsplash.com/photo-1620829813573-7c9e1877706f?crop=entropy&cs=srgb&fm=jpg&q=85",
+    "library": "https://images.unsplash.com/photo-1741699427706-7bfb38c716d8?crop=entropy&cs=srgb&fm=jpg&q=85"
+  },
+  "sections": {
+    "hero": {
+      "type": "Split Layout",
+      "content": "Headline: 'Engineering Reliability. Building Careers.' Subhead: 'Master DevOps, Cloud, and Security with enterprise-grade training.' CTA: 'Explore Programs'",
+      "visual": "3D Abstract Cloud/Network or High-quality Server Room image with overlay"
+    },
+    "courses": {
+      "type": "Grid",
+      "items": ["DevOps", "SRE", "DevSecOps", "MLOps", "AIOps", "Cyber Security"],
+      "style": "Card with Icon, Title, Description, 'Learn More' link"
+    },
+    "trust": {
+      "type": "Logo Strip",
+      "style": "Monochrome logos, opacity 50%, hover 100%"
+    },
+    "stats": {
+      "type": "Bento Grid",
+      "items": ["500+ Placements", "50+ Corporate Partners", "100% Practical Learning"]
+    }
+  },
+  "instructions_to_main_agent": [
+    "Use 'Plus Jakarta Sans' for all headings. Import from Google Fonts.",
+    "Implement 'Lenis' for smooth scrolling immediately.",
+    "Use 'framer-motion' for all page transitions and scroll reveals.",
+    "Do not use default Shadcn cards. Customize them to be cleaner, with less border and more shadow.",
+    "Ensure the 'Contact Us' form is prominent and uses Zod validation.",
+    "Use the provided image URLs for specific sections. Do not use placeholders.",
+    "Create a 'floating' effect for tech icons (Kubernetes, Docker, AWS) in the Hero section.",
+    "Ensure mobile responsiveness is perfect. Stack grids to 1 column on mobile."
+  ],
+  "UNIVERSAL_GUIDELINES_FOR_MAIN_AGENT": [
+    "Dark colors look good when used independently without gradients. DO NOT use dark colors as gradients",
+    "Don't make generic centered layouts, simplistic gradients, and uniform styling.",
+    "Create depth through layered design elements with z-index hierarchy",
+    "Use glass-morphism effects with backdrop filters (12-24px blur)",
+    "You MUST NOT apply universal transition. Eg: transition: all. This results in breaking transforms.",
+    "You MUST NOT center align the app container.",
+    "Always use modern button styles like pill-shaped, or sharp button with interaction animations.",
+    "NEVER: use AI assistant Emoji characters like 🤖🧠 etc for icons.",
+    "Every interaction needs micro-animations.",
+    "Use 2-3x more spacing than feels comfortable.",
+    "Subtle grain textures, noise overlays, custom cursors, selection states, and loading animations.",
+    "Main agent relies on these image URLs. Missing categories = main agent will use placeholder text which is FORBIDDEN",
+    "Prioritize using pre-existing components from src/components/ui when applicable",
+    "Components MUST use named exports",
+    "Pages MUST use default exports",
+    "Use sonner for toasts"
+  ]
+}
